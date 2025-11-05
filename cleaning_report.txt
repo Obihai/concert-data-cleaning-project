@@ -1,0 +1,14 @@
+CONCERT TOURS DATA CLEANING REPORT
+============================================================
+
+Original rows: 20
+Cleaned rows: 20
+Data quality improvement: 0.0%
+
+Issues Fixed:
+- Removed special characters from tour titles
+- Converted monetary values to numeric format
+- Standardized year ranges
+- Cleaned reference markers
+- Handled missing values
+- Sorted and re-ranked data
